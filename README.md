@@ -91,19 +91,21 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Observations
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="1600" height="853" alt="image" src="https://github.com/user-attachments/assets/30340ca6-9764-4609-9ef1-a1e1b1913f0f" />
+<img width="1600" height="844" alt="image" src="https://github.com/user-attachments/assets/d7857a88-5c54-4963-903f-31ccfdcfcfb1" />
+
 
 
 ### Graphs
 
 * S11 vs frequency
-*(Include your own graph)*
+<img width="1600" height="858" alt="image" src="https://github.com/user-attachments/assets/2458cfec-06cf-4e7e-aa01-bb4dfcb53a8d" />
 
 * VSWR vs frequency
-*(Include your own graph)*
+<img width="1600" height="858" alt="image" src="https://github.com/user-attachments/assets/cabfac6d-ec25-452e-94a8-bf1412dc9b04" />
 
 * 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+<img width="1623" height="666" alt="image" src="https://github.com/user-attachments/assets/35699132-d9e0-4a81-be00-826f7a13efc8" />
 ---
 
 ## Precautions
@@ -115,14 +117,16 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = GHz  
+Resonant Frequency = 2.4GHz
 
-Return loss = dB
+Return loss = -20dB
 
-VSWR = 
+VSWR = 1.22
 
-Gain = 
+Gain = 2.15db
+
+
 
 ## Conclusion
 
-A half-wave dipole antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A half-wave dipole antenna was designed and simulated at 2.4 GHz using Ansys HFSS.
